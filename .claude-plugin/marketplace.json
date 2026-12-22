@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "act101-skills-marketplace",
+  "description": "Standalone development workflow skills.",
+  "owner": {
+    "name": "act101-ai",
+    "url": "https://github.com/act101-ai"
+  },
+  "plugins": [
+    {
+      "name": "act101-skills",
+      "description": "Standalone development workflow skills.",
+      "version": "0.1.1",
+      "author": {
+        "name": "act101-ai",
+        "url": "https://github.com/act101-ai"
+      },
+      "source": "./plugin",
+      "category": "development"
+    }
+  ]
+}

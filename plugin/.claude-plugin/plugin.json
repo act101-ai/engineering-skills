@@ -1,0 +1,16 @@
+{
+  "name": "act101-skills",
+  "version": "0.1.1",
+  "description": "Standalone development workflow skills.",
+  "author": {
+    "name": "act101-ai",
+    "url": "https://github.com/act101-ai"
+  },
+  "repository": "https://github.com/act101-ai/engineering-skills",
+  "license": "MIT",
+  "keywords": [
+    "development",
+    "workflow",
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+name: Skills
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run skill tests
+        run: python3 -m unittest discover -s tests/skills -v
